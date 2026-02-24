@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login & Register</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, rgb(97, 44, 14), #a2864b);
+    }
+
+    .container {
+        width: 350px;
+        background: #fff;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .container h2 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .input-group {
+        margin-bottom: 15px;
+    }
+
+    .input-group label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+    }
+
+    .input-group input {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        outline: none;
+        transition: 0.3s;
+    }
+
+    .input-group input:focus {
+        border-color: #667eea;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 10px;
+        border: none;
+        background: #667eea;
+        color: white;
+        font-size: 16px;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #5a67d8;
+    }
+
+    .switch {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .switch label {
+        color: #667eea;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    /* Hide checkbox */
+    #toggle {
+        display: none;
+    }
+
+    /* Hide register form by default */
+    .register-form {
+        display: none;
+    }
+
+    /* Toggle forms */
+    #toggle:checked ~ .container .login-form {
+        display: none;
+    }
+
+    #toggle:checked ~ .container .register-form {
+        display: block;
+    }
+</style>
+</head>
+<link rel="stylesheet" href="styles.css">
+<body>
+
+<input type="checkbox" id="toggle">
+
+<div class="container">
+    
+    <!-- Login Form -->
+    <form class="login-form" action="home.html">
+        <h2>Login</h2>
+
+        <div class="input-group">
+            <label>Email</label>
+            <input type="email" required>
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+            <input type="password" required>
+        </div>
+
+        <button type="submit" class="btn">Login</button>
+
+        <div class="switch">
+            Don't have an account? 
+            <label for="toggle">Register</label>
+        </div>
+    </form>
+
+    <!-- Register Form -->
+    <form class="register-form">
+        <h2>Register</h2>
+
+        <div class="input-group">
+            <label>Full Name</label>
+            <input type="text" required>
+        </div>
+
+        <div class="input-group">
+            <label>Email</label>
+            <input type="email" required>
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+            <input type="password" required>
+        </div>
+
+        <button type="submit" class="btn">Register</button>
+
+        <div class="switch">
+            Already have an account? 
+            <label for="toggle">Login</label>
+        </div>
+    </form>
+
+</div>
+
+</body>
+</html>

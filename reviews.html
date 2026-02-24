@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guitar Shop - Reviews</title>
+</head>
+<link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+<link rel="stylesheet" href="styles.css">
+<body>
+    <nav>
+      <div class="nav__header">
+        <div class="nav__logo">
+          <a href="#" class="logo">guitar.shop</a>
+        </div>
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-line"></i>
+        </div>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="aboutUs.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="review.html">Reviews</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="FAQ.html">FAQ</a></li>
+      </ul>
+      <div class="nav__search" id="nav-search">
+        <input type="text" placeholder="Search" />
+        <span><i class="ri-search-2-line"></i></span>
+      </div>
+    </nav>
+
+    <section class="section__container client__container">
+      <div class="client__content">
+        <h2 class="section__header">What our happy client say</h2>
+        <p class="section__description">
+          Testimonials Highlighting Our Commitment to Quality, Exceptional
+          Service, and Customer Satisfaction
+        </p>
+        <!-- Slider main container -->
+        <div class="swiper">
+          <!-- Additional required wrapper -->
+          <div class="swiper-wrapper">
+            <!-- Slides -->
+            <div class="swiper-slide">
+              <div class="client__card">
+                <img src="assets/user-1.jpg" alt="user" />
+                <div>
+                  <p>
+                    “The quality of the guitar I purchased is outstanding. The tone is rich, the finish is beautiful, and my students immediately noticed the difference. The service was smooth and professional from start to finish.”
+                  </p>
+                  <h4>David Miller</h4>
+                  <h5>Guitar Instructor</h5>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="client__card">
+                <img src="assets/user-2.jpg" alt="user" />
+                <div>
+                  <p>
+                    “Finding the right guitar changed my stage performance completely. It feels comfortable, sounds amazing, and looks fantastic under the lights. Highly recommended for any serious player.”
+                  </p>
+                  <h4>Sarah Thompson</h4>
+                  <h5>Band Performer</h5>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="client__card">
+                <img src="assets/user-3.jpg" alt="user" />
+                <div>
+                  <p>
+                    “I’ve played many instruments over the years, but this one truly stands out. Incredible sound, perfect setup, and fast delivery. It’s now my go-to guitar for recording sessions.”
+                  </p>
+                  <h4>Michael Lee</h4>
+                  <h5>Studio Musician</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

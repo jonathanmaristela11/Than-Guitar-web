@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guitar Shop - Contact Us</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+            font-family: sans-serif;
+            background-color: #e8f0fe;
+        } */
+        .contact{
+            min-height: 100hv;
+            padding: 50px;
+            text-align: center;
+        }
+        .container{
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .container h2{
+            font-family: 36px;
+            margin-bottom: 40px;
+            color: #333;
+        }
+        .contact-wrapper{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-gap: 30px;
+        }
+        .contact-form{
+        text-align: left;
+        }
+        .contact-form h3{
+            font-size: 23px;
+            margin-bottom: 20px;
+            color:333;
+        }
+        .form-group{
+            margin-bottom: 20px;
+        }
+        input, textarea{
+            width: 100%;
+            padding:12px;
+            border-radius: 8px;
+            border: none;
+            background-color: #f8f0fa;
+            color: #333;
+        }
+
+        textarea{
+            height: 115px;
+        }
+        
+        input:focus,
+        textarea:focus{
+            outline:none;
+            box-shadow: 0 0 8px #bbb;
+        }
+        button{
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #4caf50;
+            color:#fff;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+        button:hover{
+            background-color: #45a049;
+        }
+        .contact-info{
+            text-align: left;
+        }
+        .contact-info h3{
+            font-size: 24px;
+            margin-bottom: 20px;
+            color:#333;
+        }
+        .contact-info p{
+            margin-bottom: 10px;
+            color:#555;
+        }
+        .contact-info i{
+            color:#4caf50;
+            margin-right: 10px;
+        }
+        @media screen and (max-width: 768px){
+            .container{
+                padding:20px;
+            }
+            .contact-wrapper{
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+      <div class="nav__header">
+        <div class="nav__logo">
+          <a href="#" class="logo">guitar.shop</a>
+        </div>
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-line"></i>
+        </div>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="aboutUs.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="FAQ.html">FAQ</a></li>
+      </ul>
+      <div class="nav__search" id="nav-search">
+        <input type="text" placeholder="Search" />
+        <span><i class="ri-search-2-line"></i></span>
+      </div>
+    </nav>
+
+    <section class="contact">
+        <div class="container">
+            <h2>Contact  Us</h2>
+            <div class="contact-wrapper">
+                <div class="contact-form">
+                    <h3>Send us a message</h3>
+                    <form>
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name">
+                        </div> 
+                        <div class="form-group">
+                            <input type="text" name="Email" placeholder="Your Email">
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Send a message..."></textarea>
+                        </div>
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                     <p><i class="fas fa-phone"></i>+63 912 345 6789</p>
+                     <p><i class="fas fa-envelope"></i>guitarshop@gmail.com</p>
+                     <p><i class="fas fa-map-marker-alt"></i>123 ST, Mabalacat, Pampanga</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
